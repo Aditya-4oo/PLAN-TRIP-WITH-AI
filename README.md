@@ -1,14 +1,3 @@
----
-title: TripMate AI
-emoji: ✈️
-colorFrom: blue
-colorTo: purple
-sdk: docker
-app_port: 8000
-pinned: false
-short_description: Multi-agent AI travel planner built with LangGraph
----
-
 # ✈️ TripMate AI
 
 A multi-agent travel planner built with **LangGraph**, **Groq**, **Tavily** and **FastAPI**.
