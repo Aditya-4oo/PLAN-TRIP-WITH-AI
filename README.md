@@ -145,7 +145,4 @@ Open http://localhost:8000 (health check: `/health`).
 - LangSmith tracing and an evaluation set
 - Saved trips and login
 
-## Author
 
-**Dibyansh Yadav**: BSc Computer Science & Data Analytics, IIT Patna.
-Built as part of a GenAI and agentic AI portfolio.
